@@ -1,2 +1,3 @@
 # Mahatrader
-Mastervanalisa pasar forex 
+Masteranalisa pasar forex 
+negosiator profesional and handal 
