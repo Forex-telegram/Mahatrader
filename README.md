@@ -1,0 +1,2 @@
+# Mahatrader
+Mastervanalisa pasar forex 
